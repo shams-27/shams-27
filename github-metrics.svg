@@ -36,17 +36,17 @@ h2.field, h3.field {
                         <div class="field calendar">
                             <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 210 11" width="210" height="16">
                                 <g>
-                                    <rect class="day" x="0" y="0" width="11" height="11" fill="#40c463" rx="2" ry="2"/>
+                                    <rect class="day" x="0" y="0" width="11" height="11" fill="#9be9a8" rx="2" ry="2"/>
                                     <rect class="day" x="15" y="0" width="11" height="11" fill="#9be9a8" rx="2" ry="2"/>
                                     <rect class="day" x="30" y="0" width="11" height="11" fill="#9be9a8" rx="2" ry="2"/>
                                     <rect class="day" x="45" y="0" width="11" height="11" fill="#9be9a8" rx="2" ry="2"/>
                                     <rect class="day" x="60" y="0" width="11" height="11" fill="#9be9a8" rx="2" ry="2"/>
-                                    <rect class="day" x="75" y="0" width="11" height="11" fill="#9be9a8" rx="2" ry="2"/>
-                                    <rect class="day" x="90" y="0" width="11" height="11" fill="#216e39" rx="2" ry="2"/>
-                                    <rect class="day" x="105" y="0" width="11" height="11" fill="#40c463" rx="2" ry="2"/>
-                                    <rect class="day" x="120" y="0" width="11" height="11" fill="#216e39" rx="2" ry="2"/>
-                                    <rect class="day" x="135" y="0" width="11" height="11" fill="#40c463" rx="2" ry="2"/>
-                                    <rect class="day" x="150" y="0" width="11" height="11" fill="#ebedf0" rx="2" ry="2"/>
+                                    <rect class="day" x="75" y="0" width="11" height="11" fill="#216e39" rx="2" ry="2"/>
+                                    <rect class="day" x="90" y="0" width="11" height="11" fill="#40c463" rx="2" ry="2"/>
+                                    <rect class="day" x="105" y="0" width="11" height="11" fill="#216e39" rx="2" ry="2"/>
+                                    <rect class="day" x="120" y="0" width="11" height="11" fill="#40c463" rx="2" ry="2"/>
+                                    <rect class="day" x="135" y="0" width="11" height="11" fill="#ebedf0" rx="2" ry="2"/>
+                                    <rect class="day" x="150" y="0" width="11" height="11" fill="#9be9a8" rx="2" ry="2"/>
                                     <rect class="day" x="165" y="0" width="11" height="11" fill="#9be9a8" rx="2" ry="2"/>
                                     <rect class="day" x="180" y="0" width="11" height="11" fill="#9be9a8" rx="2" ry="2"/>
                                     <rect class="day" x="195" y="0" width="11" height="11" fill="#ebedf0" rx="2" ry="2"/>
@@ -77,14 +77,14 @@ h2.field, h3.field {
                         <rect x="0" y="0" width="460" height="8" fill="white" rx="5"/>
                     </mask>
                     <rect mask="url(#languages-bar)" x="0" y="0" width="0" height="8" fill="#d1d5da"/>
-                    <rect mask="url(#languages-bar)" x="0" y="0" width="318.41122056085663" height="8" fill="#3178c6"/>
-                    <rect mask="url(#languages-bar)" x="318.41122056085663" y="0" width="39.114099931084375" height="8" fill="#5ab5a8"/>
-                    <rect mask="url(#languages-bar)" x="357.525320491941" y="0" width="23.932622119515468" height="8" fill="#5a7ab5"/>
-                    <rect mask="url(#languages-bar)" x="381.4579426114565" y="0" width="23.225259805047642" height="8" fill="#b5775a"/>
-                    <rect mask="url(#languages-bar)" x="404.6832024165041" y="0" width="20.940723991208973" height="8" fill="#b5b55a"/>
-                    <rect mask="url(#languages-bar)" x="425.62392640771304" y="0" width="18.541054511916233" height="8" fill="#b5a87a"/>
-                    <rect mask="url(#languages-bar)" x="444.1649809196293" y="0" width="10.032992069560208" height="8" fill="#7a9bb5"/>
-                    <rect mask="url(#languages-bar)" x="454.19797298918945" y="0" width="5.802027010810495" height="8" fill="#336790"/>
+                    <rect mask="url(#languages-bar)" x="0" y="0" width="317.98561126445645" height="8" fill="#3178c6"/>
+                    <rect mask="url(#languages-bar)" x="317.98561126445645" y="0" width="39.570563569508955" height="8" fill="#5ab5a8"/>
+                    <rect mask="url(#languages-bar)" x="357.55617483396543" y="0" width="23.90063220897351" height="8" fill="#5a7ab5"/>
+                    <rect mask="url(#languages-bar)" x="381.4568070429389" y="0" width="23.300335428997723" height="8" fill="#b5775a"/>
+                    <rect mask="url(#languages-bar)" x="404.7571424719367" y="0" width="20.91273324770342" height="8" fill="#b5b55a"/>
+                    <rect mask="url(#languages-bar)" x="425.66987571964006" y="0" width="18.516271323838144" height="8" fill="#b5a87a"/>
+                    <rect mask="url(#languages-bar)" x="444.18614704347823" y="0" width="10.019581315102522" height="8" fill="#7a9bb5"/>
+                    <rect mask="url(#languages-bar)" x="454.20572835858076" y="0" width="5.794271641419254" height="8" fill="#336790"/>
                 </svg>
                 <div class="row fill-width">
                     <section>
@@ -96,7 +96,7 @@ h2.field, h3.field {
                                 TypeScript
                             </div>
                             <small>
-                                <div>69.22%</div>
+                                <div>69.13%</div>
                             </small>
                         </div>
                         <div class="field language details">
@@ -142,7 +142,7 @@ h2.field, h3.field {
                                 CSS
                             </div>
                             <small>
-                                <div>8.5%</div>
+                                <div>8.6%</div>
                             </small>
                         </div>
                         <div class="field language details">
@@ -153,7 +153,7 @@ h2.field, h3.field {
                                 HTML
                             </div>
                             <small>
-                                <div>5.05%</div>
+                                <div>5.07%</div>
                             </small>
                         </div>
                         <div class="field language details">
