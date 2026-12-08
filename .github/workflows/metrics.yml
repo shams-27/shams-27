@@ -1,8 +1,10 @@
 name: Generate Profile Metrics
+
 on:
   schedule:
     - cron: "0 0 * * *"
   workflow_dispatch:
+
 jobs:
   github-metrics:
     runs-on: ubuntu-latest
@@ -21,7 +23,6 @@ jobs:
           base: header
           config_timezone: UTC
           config_padding: 4%
-          # Languages section
           plugin_languages: yes
           plugin_languages_sections: most-used
           plugin_languages_details: percentage, lines
@@ -29,8 +30,6 @@ jobs:
           plugin_languages_categories: programming, markup, stylesheet, data
           plugin_languages_colors: "C:#7A9BB5, C++:#A67AB5, Bash:#7AB58A, PowerShell:#B5A87A, HTML:#B5775A, CSS:#5AB5A8, JavaScript:#B5B55A, Java:#B5645A, Python:#5A7AB5, Markdown:#999999"
           plugin_languages_threshold: 0%
-          # Custom muted text colors, handled natively by the action itself
-          # instead of post-processing the SVG with a separate script.
           extras_css: |
             h2, h3, .field, text, span, div, small {
               color: #8A9AA8 !important;
@@ -49,23 +48,12 @@ jobs:
             github-contribution-grid.svg?palette=github-dark&color_snake=#7A9AA8
             github-contribution-grid-snake.gif?palette=github-dark&color_snake=#7A9AA8
 
-      - name: Generate streak stats
-        uses: DenverCoder1/github-readme-streak-stats@main
-        with:
-          token: ${{ secrets.METRICS_TOKEN }}
-          options: user=shams-27&theme=onedark-duo&hide_border=true&disable_animations=false
-          path: github-streak.svg
-
       - name: Commit generated files
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add github-streak.svg github-contribution-grid.svg github-contribution-grid-snake.gif
-          git commit -m "Update streak stats and contribution graph" || exit 0
-          # The metrics step above may have already committed directly to
-          # main via its own internal committer, so the local checkout can
-          # be behind. Rebase onto the latest main before pushing; the two
-          # commits touch disjoint files, so this should never conflict.
+          git add github-contribution-grid.svg github-contribution-grid-snake.gif
+          git commit -m "Update contribution graph" || exit 0
           git fetch origin main
           git rebase origin/main
           git push origin main
