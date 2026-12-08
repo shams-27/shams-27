@@ -2,31 +2,35 @@
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=35&duration=3000&pause=1000&color=a5f3fc&center=true&vCenter=true&repeat=true&random=false&width=800&lines=Shams+Kabir;Learning+Everyday;Small+Fun+Projects)](https://git.io/typing-svg)
 
+<img src="https://raw.githubusercontent.com/shams-27/shams-27/main/github-contribution-grid.svg" alt="Contribution Snake" width="100%" />
+
 </div>
 
-<!--[![GitHub Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=shams-27&theme=github-compact&hide_title=true&hide_border=true)](https://github.com/ashutosh00710/github-readme-activity-graph)>
-
-<!---->
 <table>
   <tr>
     <td>
-      <img src="https://raw.githubusercontent.com/shams-27/github-stats-transparent/output/generated/overview.svg" alt="GitHub Stats" width="100%" style="display: flex" />
+      <img src="https://raw.githubusercontent.com/shams-27/github-stats-transparent/output/generated/overview.svg" alt="GitHub Stats" width="100%" />
     </td>
     <td>
-      <img src="https://raw.githubusercontent.com/shams-27/github-stats-transparent/output/generated/languages.svg" alt="GitHub Languages" width="100%" style="display: flex" />
+      <img src="https://raw.githubusercontent.com/shams-27/github-stats-transparent/output/generated/languages.svg" alt="GitHub Languages" width="100%" />
     </td>
   </tr>
 </table>
-<!---->
+
+<div align="center">
+
+<img src="https://streak-stats.demolab.com?user=shams-27&theme=onedark-duo&hide_border=true" alt="GitHub Streak" />
+
+</div>
 
 <div align="center">
 
 ### Featured Projects
 
 <table width="100%">
-  
+
 <tr>
-  
+
 <td width="50%" valign="top">
 
 ### Employee Management System
@@ -41,7 +45,7 @@ A file-based C project for managing employee records, payroll, and attendance vi
 <td width="50%" valign="top">
 
 ### Auto GCC Solution
-[![View](https://img.shields.io/badge/View_Repository-6C7A89?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Shams-27/Auto-GCC)
+[![View](https://img.shields.io/badge/View_Repository-6C7A89?style=for-the-badge&logo=github&logoColor=white)](https://github.com/shams-27/Auto-GCC)
 
 `Language` — `PowerShell`
 
@@ -52,9 +56,9 @@ Instantly installs GCC / G++ (MinGW-w64) on Windows with a single command. No ma
 </tr>
 
 <tr>
-  
+
 <td width="50%" valign="top">
-  
+
 ### NeatFreak
 [![View](https://img.shields.io/badge/View_Repository-6C7A89?style=for-the-badge&logo=github&logoColor=white)](https://github.com/shams-27/NeatFreak)
 
@@ -67,7 +71,7 @@ A lightweight Bash script that automatically organizes your Downloads folder by 
 <td width="50%" valign="top">
 
 ### Conduit
-[![View](https://img.shields.io/badge/View_Repository-6C7A89?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Shams-27/conduit)
+[![View](https://img.shields.io/badge/View_Repository-6C7A89?style=for-the-badge&logo=github&logoColor=white)](https://github.com/shams-27/conduit)
 
 `Language` — `HTML` `CSS` `JavaScript`
 
