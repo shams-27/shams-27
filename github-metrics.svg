@@ -37,19 +37,19 @@ h2.field, h3.field {
                             <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 210 11" width="210" height="16">
                                 <g>
                                     <rect class="day" x="0" y="0" width="11" height="11" fill="#40c463" rx="2" ry="2"/>
-                                    <rect class="day" x="15" y="0" width="11" height="11" fill="#40c463" rx="2" ry="2"/>
+                                    <rect class="day" x="15" y="0" width="11" height="11" fill="#216e39" rx="2" ry="2"/>
                                     <rect class="day" x="30" y="0" width="11" height="11" fill="#216e39" rx="2" ry="2"/>
-                                    <rect class="day" x="45" y="0" width="11" height="11" fill="#216e39" rx="2" ry="2"/>
-                                    <rect class="day" x="60" y="0" width="11" height="11" fill="#9be9a8" rx="2" ry="2"/>
+                                    <rect class="day" x="45" y="0" width="11" height="11" fill="#9be9a8" rx="2" ry="2"/>
+                                    <rect class="day" x="60" y="0" width="11" height="11" fill="#ebedf0" rx="2" ry="2"/>
                                     <rect class="day" x="75" y="0" width="11" height="11" fill="#ebedf0" rx="2" ry="2"/>
-                                    <rect class="day" x="90" y="0" width="11" height="11" fill="#ebedf0" rx="2" ry="2"/>
-                                    <rect class="day" x="105" y="0" width="11" height="11" fill="#40c463" rx="2" ry="2"/>
-                                    <rect class="day" x="120" y="0" width="11" height="11" fill="#ebedf0" rx="2" ry="2"/>
+                                    <rect class="day" x="90" y="0" width="11" height="11" fill="#40c463" rx="2" ry="2"/>
+                                    <rect class="day" x="105" y="0" width="11" height="11" fill="#ebedf0" rx="2" ry="2"/>
+                                    <rect class="day" x="120" y="0" width="11" height="11" fill="#30a14e" rx="2" ry="2"/>
                                     <rect class="day" x="135" y="0" width="11" height="11" fill="#30a14e" rx="2" ry="2"/>
-                                    <rect class="day" x="150" y="0" width="11" height="11" fill="#30a14e" rx="2" ry="2"/>
+                                    <rect class="day" x="150" y="0" width="11" height="11" fill="#9be9a8" rx="2" ry="2"/>
                                     <rect class="day" x="165" y="0" width="11" height="11" fill="#9be9a8" rx="2" ry="2"/>
-                                    <rect class="day" x="180" y="0" width="11" height="11" fill="#9be9a8" rx="2" ry="2"/>
-                                    <rect class="day" x="195" y="0" width="11" height="11" fill="#ebedf0" rx="2" ry="2"/>
+                                    <rect class="day" x="180" y="0" width="11" height="11" fill="#ebedf0" rx="2" ry="2"/>
+                                    <rect class="day" x="195" y="0" width="11" height="11" fill="#40c463" rx="2" ry="2"/>
                                 </g>
                             </svg>
                         </div>
@@ -77,14 +77,14 @@ h2.field, h3.field {
                         <rect x="0" y="0" width="460" height="8" fill="white" rx="5"/>
                     </mask>
                     <rect mask="url(#languages-bar)" x="0" y="0" width="0" height="8" fill="#d1d5da"/>
-                    <rect mask="url(#languages-bar)" x="0" y="0" width="216.40390526063" height="8" fill="#5a7ab5"/>
-                    <rect mask="url(#languages-bar)" x="216.40390526063" y="0" width="90.12765638866478" height="8" fill="#3178c6"/>
-                    <rect mask="url(#languages-bar)" x="306.5315616492948" y="0" width="60.38897575308378" height="8" fill="#b5b55a"/>
-                    <rect mask="url(#languages-bar)" x="366.9205374023786" y="0" width="42.59500917689025" height="8" fill="#b5775a"/>
-                    <rect mask="url(#languages-bar)" x="409.51554657926886" y="0" width="21.667983739022716" height="8" fill="#89e051"/>
-                    <rect mask="url(#languages-bar)" x="431.18353031829156" y="0" width="14.357954581447997" height="8" fill="#5ab5a8"/>
-                    <rect mask="url(#languages-bar)" x="445.54148489973954" y="0" width="9.475683112506312" height="8" fill="#dc566d"/>
-                    <rect mask="url(#languages-bar)" x="455.01716801224586" y="0" width="4.982831987754165" height="8" fill="#b5a87a"/>
+                    <rect mask="url(#languages-bar)" x="0" y="0" width="222.66008974200508" height="8" fill="#5a7ab5"/>
+                    <rect mask="url(#languages-bar)" x="222.66008974200508" y="0" width="92.73322510315899" height="8" fill="#3178c6"/>
+                    <rect mask="url(#languages-bar)" x="315.39331484516407" y="0" width="61.781337203990105" height="8" fill="#b5b55a"/>
+                    <rect mask="url(#languages-bar)" x="377.17465204915413" y="0" width="37.760422289664284" height="8" fill="#b5775a"/>
+                    <rect mask="url(#languages-bar)" x="414.9350743388184" y="0" width="22.29439990026296" height="8" fill="#89e051"/>
+                    <rect mask="url(#languages-bar)" x="437.2294742390814" y="0" width="14.869365926740914" height="8" fill="#5ab5a8"/>
+                    <rect mask="url(#languages-bar)" x="452.0988401658223" y="0" width="5.126884453524328" height="8" fill="#b5a87a"/>
+                    <rect mask="url(#languages-bar)" x="457.2257246193466" y="0" width="2.7742753806533607" height="8" fill="#7a9bb5"/>
                 </svg>
                 <div class="row fill-width">
                     <section>
@@ -96,7 +96,7 @@ h2.field, h3.field {
                                 Python
                             </div>
                             <small>
-                                <div>47.04%</div>
+                                <div>48.4%</div>
                             </small>
                         </div>
                         <div class="field language details">
@@ -107,7 +107,7 @@ h2.field, h3.field {
                                 JavaScript
                             </div>
                             <small>
-                                <div>13.13%</div>
+                                <div>13.43%</div>
                             </small>
                         </div>
                         <div class="field language details">
@@ -118,18 +118,18 @@ h2.field, h3.field {
                                 Shell
                             </div>
                             <small>
-                                <div>4.71%</div>
+                                <div>4.85%</div>
                             </small>
                         </div>
                         <div class="field language details">
                             <div class="field">
                                 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
-                                    <path fill="#dc566d" fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8z"/>
+                                    <path fill="#b5a87a" fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8z"/>
                                 </svg>
-                                Standard ML
+                                PowerShell
                             </div>
                             <small>
-                                <div>2.06%</div>
+                                <div>1.11%</div>
                             </small>
                         </div>
                     </section>
@@ -142,7 +142,7 @@ h2.field, h3.field {
                                 TypeScript
                             </div>
                             <small>
-                                <div>19.59%</div>
+                                <div>20.16%</div>
                             </small>
                         </div>
                         <div class="field language details">
@@ -153,7 +153,7 @@ h2.field, h3.field {
                                 HTML
                             </div>
                             <small>
-                                <div>9.26%</div>
+                                <div>8.21%</div>
                             </small>
                         </div>
                         <div class="field language details">
@@ -164,18 +164,18 @@ h2.field, h3.field {
                                 CSS
                             </div>
                             <small>
-                                <div>3.12%</div>
+                                <div>3.23%</div>
                             </small>
                         </div>
                         <div class="field language details">
                             <div class="field">
                                 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
-                                    <path fill="#b5a87a" fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8z"/>
+                                    <path fill="#7a9bb5" fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8z"/>
                                 </svg>
-                                PowerShell
+                                C
                             </div>
                             <small>
-                                <div>1.08%</div>
+                                <div>0.6%</div>
                             </small>
                         </div>
                     </section>
